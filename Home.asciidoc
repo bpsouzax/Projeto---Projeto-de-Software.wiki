@@ -6,7 +6,8 @@ Pedro Henrique Leite - 10419352
 
 Bem-vindo ao Wiki da **Rede Mais Social**.  
 
-##Índice
+---
+
 - [Visão Geral](Visao-Geral.md)
 - [Especificação de Requisitos](Especificacao-de-Requisitos.md)
 - [Cenários de Uso](Cenarios-de-Uso.md)
