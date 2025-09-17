@@ -1,4 +1,4 @@
-#Protótipo – Sequência de Telas
+# Protótipo – Sequência de Telas
 
 ## UC002 – Solicitar Afiliação
 - Tela 1: Solicitar (E-mail, CPF/CNPJ)  
