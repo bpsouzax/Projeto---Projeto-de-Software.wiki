@@ -2,10 +2,9 @@ Bruno de Paula Souza - 10439739
 
 Pedro Henrique Leite - 10419352
 
-Rede Mais Social
 
-Bem-vindo ao Wiki do projeto **Rede Mais Social**.  
-Aqui você encontrará a documentação completa do sistema, incluindo visão geral, requisitos, protótipo, casos de uso e arquitetura.
+
+Bem-vindo ao Wiki da **Rede Mais Social**.  
 
 ---
 
