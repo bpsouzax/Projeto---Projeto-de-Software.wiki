@@ -1,12 +1,12 @@
 # UC003 – Aprovar Afiliação
 
-##Objetivo
+## Objetivo
 Permitir que o representante da Rede Mais Social aprove/reprove solicitações.
 
-##Atores
+## Atores
 - Representante da Rede Mais Social
 
-##Fluxo Principal
+## Fluxo Principal
 1. Representante busca candidatos pendentes  
 2. Sistema exibe lista  
 3. Representante seleciona candidato  
