@@ -14,3 +14,5 @@ Permitir que o representante da Rede Mais Social aprove/reprove solicitações.
 5. Representante aprova ou rejeita  
 6. Sistema gera login e senha em caso de aprovação  
 7. Sistema envia e-mail com resultado  
+
+![UC003 Aprovar Afiliacao](https://github.com/bpsouzax/Projeto---Projeto-de-Software/blob/main/UC003.png)
