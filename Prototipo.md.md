@@ -18,3 +18,4 @@
 - Tela 5: Rejeição (motivo)  
 - Tela 6: Resultado (Aprovado/Recusado)
 
+![Prototipo](https://github.com/bpsouzax/Projeto---Projeto-de-Software/blob/main/Caso%202.png)
