@@ -20,3 +20,5 @@ Permitir que o voluntário solicite a afiliação à plataforma Rede Mais Social
 11. Sistema envia e-mail de validação  
 12. Candidato valida por e-mail  
 13. Sistema atualiza status para **Aguardando aprovação**  
+
+![UC002 Solicitar Afiliacao](https://github.com/bpsouzax/Projeto---Projeto-de-Software/blob/main/UC002.png)
