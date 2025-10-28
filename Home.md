@@ -15,5 +15,5 @@ Bem-vindo ao Wiki da **Rede Mais Social**.
   - [UC003 – Aprovar Afiliação](UC003-Aprovar-Afiliacao.md)
 - [Protótipo (Sequência de Telas)](Prototipo.md)
 - [Classes Candidatas](Classes-Candidatas.md)
-- [Diagrama de Sequência](Diagrama de Sequência)
+- [Diagrama de Sequência](Diagrama-de-Sequência.md)
 
